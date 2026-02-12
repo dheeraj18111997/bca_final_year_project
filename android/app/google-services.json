@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "80723786567",
+    "project_id": "bookmyhotelapp",
+    "storage_bucket": "bookmyhotelapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:80723786567:android:e9f0f1a71154633729ea62",
+        "android_client_info": {
+          "package_name": "com.dheeraj.bookmyhotel"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDWaeC4Wa-comAAowJ1ywNpB9y9AmKIHrg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
